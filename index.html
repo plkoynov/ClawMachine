@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bear Bonanza</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="game-container">
+      <div class="game-info">
+        <div>Bears Collected: <span id="score">0</span></div>
+      </div>
+
+      <div class="machine">
+        <div class="machine-top">
+          <div class="machine-title">BEAR BONANZA</div>
+        </div>
+
+        <div class="glass-area">
+          <div class="claw-rail"></div>
+
+          <div class="claw-container" id="clawContainer">
+            <div class="claw-cable" id="clawCable"></div>
+            <div class="claw" id="claw">
+              <div class="claw-top"></div>
+              <div class="claw-arm left"></div>
+              <div class="claw-arm middle"></div>
+              <div class="claw-arm right"></div>
+            </div>
+          </div>
+
+          <div class="bears-container" id="bearsContainer"></div>
+        </div>
+
+        <div class="floor">
+          <div class="prize-chute">
+            <div class="prize-opening"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="control-group">
+          <div class="control-buttons">
+            <button class="btn" id="btnLeft">◄</button>
+            <button class="btn" id="btnRight">►</button>
+          </div>
+        </div>
+
+        <button class="btn btn-grab" id="btnGrab">GRAB!</button>
+      </div>
+    </div>
+
+    <div class="video-popup" id="videoPopup">
+      <div class="popup-content">
+        <div class="popup-close" id="popupClose">✕</div>
+        <div class="popup-title" id="popupTitle">You won a bear!</div>
+        <div class="video-container">
+          <iframe
+            id="videoFrame"
+            allow="
+              accelerometer;
+              autoplay;
+              clipboard-write;
+              encrypted-media;
+              gyroscope;
+              picture-in-picture;
+            "
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </div>
+
+    <script src="game.js"></script>
+  </body>
+</html>
